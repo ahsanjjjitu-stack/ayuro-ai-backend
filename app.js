@@ -121,7 +121,7 @@ app.use("/api/admin", require("./admin/adminRouter/AdminAuthRouter"));
 app.use("/api/admin", require("./admin/adminRouter/adminHospitalRouters"));
 app.use("/api/admin", require("./admin/adminRouter/adminDoctorRouters"));
 app.use("/api/admin", require("./admin/adminRouter/adminSerialRouters"));
-app.use("/api/admin", require("./admin/adminRouter/adminDashboardRouters"));
+app.use("/api/admin", require("./admin/adminRouter/adminDashBoardRouters"));
 app.use("/api/admin", require("./admin/adminRouter/adminNotificationRouters"));
 
 
